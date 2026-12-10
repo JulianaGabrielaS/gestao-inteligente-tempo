@@ -355,9 +355,55 @@ while opcao != '9':
                 print('\nOpção inválida!')
                 print('Escolha uma opção de 1 a 3.')
 
-
     elif opcao == '7':
+        print('-' * 30)
         print('RELATÓRIO')
+        print('-' * 30)
+
+        menu_relatorio = True
+
+        while menu_relatorio:
+            print('-' * 30)
+            print('1 - Resumo das atividades')
+            print('2 - Atividades concluídas')
+            print('3 - Atividades pendentes')
+            print('4 - Voltar ao menu principal')
+
+            opcao_relatorio = input('\nEscolha uma opção:\n> ').strip()
+
+            if opcao_relatorio == '1':
+                print('-' * 30)
+                print('RESUMO DAS ATIVIDADES')
+                print('-' * 30)
+
+                print('\nTotal de atividades: #')
+                print('Atividades concluídas: #')
+                print('Atividades pendentes: #')   
+
+                # Indicadores serão implementados futuramente.
+            
+            elif opcao_relatorio == '2':
+                print('-' * 30)
+                print('ATIVIDADES CONCLUÍDAS')
+                print('-' * 30)
+                #Em desenvolvimento 
+                
+            elif opcao_relatorio == '3':
+                print('-' * 30)
+                print('ATIVIDADES PENDENTES') 
+                print('-' * 30) 
+
+                #Em desenvolvimento
+
+            elif opcao_relatorio == '4':
+                print('\nVoltando ao menu principal...')
+                menu_relatorio = False
+
+            else:
+                print('\nOpção inválida!')
+                print('Escolha uma opção de 1 a 4.')
+            
+
     elif opcao == '8':
         print('REORGANIZAR TAREFA')
     elif opcao == '9':
