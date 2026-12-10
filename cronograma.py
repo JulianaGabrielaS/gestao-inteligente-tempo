@@ -272,10 +272,48 @@ while opcao != '9':
                 print('\nOpção inválida!')
                 print('Escolha um número de 1 a 5')
 
-        
-
     elif opcao == '5':
-        print('HORÁRIOS DE DESCANSO')
+
+        menu_descanso = True
+
+        while menu_descanso:
+            print('-' * 30)
+            print('HORÁRIOS DE DESCANSO')
+            print('-' * 30)
+
+            print('1 - Cadastrar horário de descanso')
+            print('2 - Consultar horário de descanso')
+            print('3 - Voltar ao menu principal')
+
+            opcao_descanso = input('\nEscolha uma opção:\n> ').strip()
+
+            if opcao_descanso == '1':
+                print('-' * 30)
+                print('CADASTRO DE DESCANSO')
+                print('-' * 30)
+                print('Vamos organizar seus momentos de descanso!')
+
+                # Cadastro de início da pausa, término da pausa,
+                # dia da semana e observações. 
+
+                print('\nFuncionalidade em desenvolvimento...')  
+
+            elif opcao_descanso == '2':
+                print('-' * 30)
+                print('HORÁRIOS DE DESCANSO')      
+                print('-' * 30)    
+
+                print('\nFuncionalidade em desenvolvimento...')
+
+            elif opcao_descanso == '3':
+                print('\nRetornando ao menu principal...')
+                menu_descanso = False
+
+            else:
+                print('\nOpção inválida!')
+                print('Selecione um número de 1 a 3.')  
+
+
     elif opcao == '6':
         print('CONCLUIR ATIVIDADE')
     elif opcao == '7':
