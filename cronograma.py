@@ -315,7 +315,47 @@ while opcao != '9':
 
 
     elif opcao == '6':
+        print('-' * 30)
         print('CONCLUIR ATIVIDADE')
+        print('-' * 30)
+
+        menu_conclusao = True
+
+        while menu_conclusao:
+            print('-' * 30)
+            print('1 - Marcar atividade como concluída')
+            print('2 - Consultar atividades concluídas')
+            print('3 - Voltar ao menu principal')
+
+            opcao_conclusao = input('\nEscolha uma opção:\n> ').strip()
+
+            if opcao_conclusao == '1':
+                print('-' * 30)
+                print('CONCLUIR ATIVIDADE')
+                print('-' * 30)
+
+                atividade = input('Selecione a atividade que deseja concluir:\n> ')
+
+                # Atividades cadastradas aparecerão aqui
+
+                print('\nFuncionalidade em desenvolvimento...')
+
+            elif opcao_conclusao == '2':
+                print('-' * 30)
+                print('ATIVIDADES CONCLUÍDAS')
+                print('-' * 30)
+
+                print('\nFuncionalidade em desenvolvimento...')
+
+            elif opcao_conclusao == '3':
+                print('\nRetornando ao menu principal...')
+                menu_conclusao = False
+
+            else:
+                print('\nOpção inválida!')
+                print('Escolha uma opção de 1 a 3.')
+
+
     elif opcao == '7':
         print('RELATÓRIO')
     elif opcao == '8':
