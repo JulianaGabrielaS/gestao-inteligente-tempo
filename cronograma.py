@@ -19,10 +19,79 @@ while opcao != '9':
     print('8 - Reorganizar tarefa')
     print('9 - Sair')
 
-    opcao = input('Escolha uma opção: ')
+    opcao = input('Escolha uma opção\n> ').strip()
 
     if opcao == '1':
+        print('-' * 30)
         print('CADASTRO DO USUÁRIO')
+        print('-' * 30)
+
+        while True:
+            nome = input('Qual é o seu nome?\n> ').strip().title()
+            if nome:
+                break
+            print('O nome não pode ficar vazio')
+
+        ocupacao = input('Qual é a sua profissão ou ocupação?\n> ').strip()
+        objetivo = input('Qual é seu principal objetivo?\n> ').strip()
+
+        hora_acordar = input('Que horas você costuma acordar?\n> ').strip()
+        hora_dormir = input('Que horas você costuma dormir?\n> ').strip()
+
+        while True:
+            horario_fixo = input('Possui horário fixo de trabalho ou estudo? (S/N)\n> ').strip().upper()
+            if horario_fixo in ('S', 'N'):
+                break
+            print('Resposta inválida. Digite S ou N.')
+
+        if horario_fixo == 'S':
+            inicio = input('Horário de início:\n> ').strip()
+            termino = input('Horário de término:\n> ').strip()
+        else:
+            inicio = 'Não informado'
+            termino = 'Não informado'
+
+        dias = input('Quais dias deseja organizar?\n> ').strip()
+
+        while True:
+            print('\nQue tipo de organização você prefere?')
+            print('1 - Flexível\n2 - Rigorosa')
+            escolha = input('> ').strip()
+            if escolha == '1':
+                organizacao = 'Flexível'
+                break
+            elif escolha == '2':
+                organizacao = 'Rigorosa'
+                break
+            print('Opção inválida. Digite 1 ou 2.')
+
+        print('\n' + '-' * 30)
+        print('CONFIRA SEUS DADOS')
+        print('-'*30)
+
+        print(f'Nome: {nome}')
+        print(f'Ocupação: {ocupacao}')
+        print(f'Objetivo: {objetivo}')
+        print(f'Horário de acordar: {hora_acordar}')
+        print(f'Horário de dormir: {hora_dormir}')
+        print(f'Disponibilidade: {inicio} às {termino}')
+        print(f'Dias disponíveis: {dias}')
+        print(f'Organização: {organizacao}')
+
+        while True:
+            confirma = input('\nOs dados estão corretos? (S/N)\n> ').strip().upper()
+            if confirma in ('S', 'N'):
+                break
+            print('Resposta inválida. Digite S ou N.')
+
+        if confirma == 'S':
+            print('\n' + '-' * 30)
+            print('CADASTRO CONCLUÍDO')
+            print('-' * 30)
+        else:
+            print('\nCadastro cancelado. Volte à opção 1 para refazer.')
+
+
     elif opcao == '2':
         print('CADASTRO DE ATIVIDADES')
     elif opcao == '3':
