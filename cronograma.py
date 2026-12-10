@@ -387,7 +387,7 @@ while opcao != '9':
                 print('ATIVIDADES CONCLUÍDAS')
                 print('-' * 30)
                 #Em desenvolvimento 
-                
+
             elif opcao_relatorio == '3':
                 print('-' * 30)
                 print('ATIVIDADES PENDENTES') 
@@ -403,10 +403,45 @@ while opcao != '9':
                 print('\nOpção inválida!')
                 print('Escolha uma opção de 1 a 4.')
             
-
     elif opcao == '8':
-        print('REORGANIZAR TAREFA')
+        print('-' * 30)
+        print('REORGANIZAR TAREFAS')
+        print('-' * 30)
+
+        menu_reorganizacao = True
+
+        while menu_reorganizacao:
+            print('-' * 30)
+            print('1 - Consultar tarefas pendentes')
+            print('2 - Reorganizar tarefas')
+            print('3 - Voltar ao menu principal')
+
+            opcao_reorganizacao = input('\nEscolha uma opção:\n> ').strip()
+
+            if opcao_reorganizacao == '1':
+                print('-' * 30)
+                print('TAREFAS PENDENTES')
+                print('-' * 30)
+
+                #Em desenvolvimento
+
+            elif opcao_reorganizacao == '2':
+                print('-' * 30)
+                print('REORGANIZAR TAREFAS')
+                print('-' * 30)
+
+                #Funcionalidades: reorganizar e encontrar novos horários
+
+            elif opcao_reorganizacao == '3':
+                print('\nVoltando ao menu principal...')
+                menu_reorganizacao = False
+
+            else:
+                print('\nOpção inválida!')
+                print('Escolha uma opção de 1 a 3.')
+
     elif opcao == '9':
-        print('Encerrando o programa....')
+        print('\nEncerrando o programa...')
+        print('Obrigado por utilizar o cronograma!')
     else:
-        print('Opção inválida')
+        print('\nOpção inválida! Tente novamente.')
