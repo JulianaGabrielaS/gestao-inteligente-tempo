@@ -91,9 +91,58 @@ while opcao != '9':
         else:
             print('\nCadastro cancelado. Volte à opção 1 para refazer.')
 
-
     elif opcao == '2':
-        print('CADASTRO DE ATIVIDADES')
+
+        continua = 'S'
+        while continua == 'S':
+            print('-' * 30)
+            print('CADASTRO DE ATIVIDADES')
+            print('-' * 30)
+
+            while True:
+                atividade = input('Nome da atividade:\n> ').strip()
+                if atividade:
+                    break
+                print('O nome da atividade não pode ficar vazio')
+
+            dia = input('Dia:\n> ').strip().upper()
+            horario = input('Horário:\n> ').strip()
+            duracao = input('Duração:\n> ').strip()
+
+            while True:
+                print('\nPRIORIDADE')
+                print('1 - Alta\n2 - Média\n3 - Baixa')
+                escolha = input('> ').strip()
+
+                if escolha == '1':
+                    prioridade = 'Alta'
+                    break
+                elif escolha == '2':
+                    prioridade = 'Média'
+                    break
+                elif escolha == '3':
+                    prioridade = 'Baixa'
+                    break
+                print('Opção inválida. Digite 1, 2 ou 3.')
+
+            print('\n' + '-' * 30)
+            print('ATIVIDADE CADASTRADA')
+            print('-' * 30)
+
+            print(f'Atividade: {atividade}')
+            print(f'Dia: {dia}')
+            print(f'Horário: {horario}')
+            print(f'Duração: {duracao}')
+            print(f'Prioridade: {prioridade}')
+
+            while True:
+                continua = input('\nDeseja adicionar outra atividade? (S/N)\n> ').strip().upper()
+                if continua in ('S', 'N'):
+                    break
+                print('Resposta inválida. Digite S ou N.')
+            
+        print('\nRetomando ao menu principal...')
+
     elif opcao == '3':
         print('VISUALIZAR CRONOGRAMA')
     elif opcao == '4':
