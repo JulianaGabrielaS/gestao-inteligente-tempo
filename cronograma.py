@@ -226,9 +226,54 @@ while opcao != '9':
                 print('\nOpção inválida!')
                 print('Digite um número de 1 a 9.')
 
-
     elif opcao == '4':
+        print('-' * 30)
         print('CONSULTAR PRIORIDADES')
+        print('-' * 30)
+
+        consulta = True
+
+        while consulta:
+            print('\n' + '-' * 30)
+            print('1 - Alta prioridade')
+            print('2 - Média prioridade')
+            print('3 - Baixa prioridade')
+            print('4 - Todas as prioridades')
+            print('5 - Voltar ao menu principal')
+
+            opcao_prioridade = input('\nEscolha uma opção:\n> ').strip()
+
+            #em desenvolvimento
+            if opcao_prioridade == '1':
+                print('-' * 30)
+                print('ALTA PRIORIDADE')
+                print('-' * 30)
+
+            elif opcao_prioridade == '2':
+                print('-' * 30)
+                print('MÉDIA PRIORIDADE')
+                print('-' * 30)
+
+            elif opcao_prioridade == '3':
+                print('-' * 30)
+                print('BAIXA PRIORIDADE')
+                print('-' * 30)
+
+            elif opcao_prioridade == '4':
+                print('-' * 30)
+                print('TODAS AS PRIORIDADES')
+                print('-' * 30)
+
+            elif opcao_prioridade == '5':
+                print('\nRetornando ao menu principal...')
+                consulta = False
+
+            else:
+                print('\nOpção inválida!')
+                print('Escolha um número de 1 a 5')
+
+        
+
     elif opcao == '5':
         print('HORÁRIOS DE DESCANSO')
     elif opcao == '6':
