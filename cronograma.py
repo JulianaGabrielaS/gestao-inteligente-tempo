@@ -65,7 +65,7 @@ while opcao != '9':
                 break
             print('Opção inválida. Digite 1 ou 2.')
 
-        print('\n' + '-' * 30)
+        print('-' * 30)
         print('CONFIRA SEUS DADOS')
         print('-'*30)
 
@@ -144,7 +144,89 @@ while opcao != '9':
         print('\nRetomando ao menu principal...')
 
     elif opcao == '3':
+        print('-' * 30)
         print('VISUALIZAR CRONOGRAMA')
+        print('-' * 30)
+
+        consulta = True
+
+        while consulta:
+            print('-' * 30)
+            print('1 - Visualizar semana inteira')
+            print('2 - Segunda-feira')
+            print('3 - Terça-feira')
+            print('4 - Quarta-feira')
+            print('5 - Quinta-feira')
+            print('6 - Sexta-feira')
+            print('7 - Sábado')
+            print('8 - Domingo')
+            print('9 - Voltar ao menu principal')
+
+            opcao_dia = input('\nEscolha a opção:\n> ').strip()
+
+            if opcao_dia == '1':
+                print('-' * 30)
+                print('CRONOGRAMA SEMANAL')
+                print('-' * 30)
+
+                print('\nSEGUNDA-FEIRA')
+                #em desenvolvimento
+                print('\nTERÇA-FEIRA')
+                #em desenvolvimento
+                print('\nQUARTA-FEIRA')
+                #em desenvolvimento
+                print('\nQUINTA-FEIRA')
+                #em desenvolvimento
+                print('\nSEXTA-FEIRA')
+                #em desenvolvimento
+                print('\nSÁBADO')
+                #em desenvolvimento
+                print('\nDOMINGO')
+                #em desenvolvimento
+
+            elif opcao_dia == '2':
+                print('-' * 30)
+                print('SEGUNDA-FEIRA')
+                print('-' * 30)
+
+            elif opcao_dia == '3':
+                print('-' * 30)
+                print('TERÇA-FEIRA')
+                print('-' * 30)
+           
+            elif opcao_dia == '4':
+                print('-' * 30)
+                print('QUARTA-FEIRA')
+                print('-' * 30)
+
+            elif opcao_dia == '5':
+                print('-' * 30)
+                print('QUINTA-FEIRA')
+                print('-' * 30)
+
+            elif opcao_dia == '6':
+                print('-' * 30)
+                print('SEXTA-FEIRA')
+                print('-' * 30)
+
+            elif opcao_dia == '7':
+                print('-' * 30)
+                print('SÁBADO')
+                print('-' * 30)
+
+            elif opcao_dia == '8':
+                print('-' * 30)
+                print('DOMINGO')
+                print('-' * 30)
+
+            elif opcao_dia == '9':
+                print('Retornando ao menu principal')
+                consulta = False
+            else:
+                print('\nOpção inválida!')
+                print('Digite um número de 1 a 9.')
+
+
     elif opcao == '4':
         print('CONSULTAR PRIORIDADES')
     elif opcao == '5':
